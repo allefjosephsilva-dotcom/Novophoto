@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel do Dono - Allef PhotoShow</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="admin.js"></script>
+</head>
+<body class="dark-theme">
+
+<header>
+    <h1>Painel do Dono</h1>
+</header>
+
+<main>
+    <section>
+        <h2>Adicionar Álbum</h2>
+        <input type="text" id="album-name" placeholder="Nome do álbum">
+        <button id="add-album">Adicionar Álbum</button>
+    </section>
+
+    <section>
+        <h2>Upload de Fotos</h2>
+        <input type="file" id="photo-upload" multiple>
+        <select id="select-album"></select>
+        <button id="upload-photos">Upload</button>
+    </section>
+
+    <section>
+        <h2>Preview de Fundo</h2>
+        <input type="color" id="bg-color-picker">
+        <button id="apply-bg">Aplicar Fundo</button>
+    </section>
+
+    <section>
+        <h2>Miniaturas</h2>
+        <div id="miniatures" style="display:grid;grid-template-columns:repeat(auto-fill,100px);gap:10px;"></div>
+    </section>
+</main>
+
+</body>
+</html>
